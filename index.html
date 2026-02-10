@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Україна — Серце Європи</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav id="navbar">
+        <a class="logo" href="index.html">
+            <span>🇺🇦</span> Україна
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Головна</a></li>
+            <li><a href="history.html">Історія</a></li>
+            <li><a href="culture.html">Культура</a></li>
+            <li><a href="cities.html">Міста</a></li>
+            <li><a href="regions.html">Області</a></li>
+            <li><a href="nature.html">Природа</a></li>
+            <li><a href="symbols.html">Символи</a></li>
+            <li><a href="cuisine.html">Кухня</a></li>
+            <li><a href="war.html">Війна</a></li>
+        </ul>
+        <div class="burger" id="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- HERO СЕКЦІЯ -->
+    <section class="hero">
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <div class="hero-flag">🇺🇦</div>
+            <h1>Ласкаво просимо до <span class="highlight">України</span></h1>
+            <p>Найбільша країна Європи з багатою історією, унікальною культурою, мальовничою природою та незламним народом. Відкрийте для себе Україну!</p>
+            <div>
+                <a href="history.html" class="btn">Дізнатися більше</a>
+                <a href="cities.html" class="btn btn-outline">Наші міста</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number counter" data-target="603628">0</span>
+                    <div class="stat-label">км² площа</div>
+                </div>
+                <div class="stat">
+                    <span class="stat-number counter" data-target="37">0</span>
+                    <div class="stat-label">млн населення</div>
+                </div>
+                <div class="stat">
+                    <span class="stat-number counter" data-target="8">0</span>
+                    <div class="stat-label">об'єктів ЮНЕСКО</div>
+                </div>
+                <div class="stat">
+                    <span class="stat-number counter" data-target="25">0</span>
+                    <div class="stat-label">регіонів</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЦИТАТИ -->
+    <section class="quotes-section">
+        <div class="quote-card">
+            <div class="quote-text" id="quoteText">«Борітеся — поборете! Вам Бог помагає! За вас правда, за вас слава і воля святая!»</div>
+            <div class="quote-author" id="quoteAuthor">— Тарас Шевченко</div>
+        </div>
+        <div class="quote-dots" id="quoteDots"></div>
+    </section>
+
+    <!-- ФАКТИ -->
+    <section class="facts-banner">
+        <h2>🇺🇦 Україна в цифрах</h2>
+        <div class="facts-container">
+            <div class="fact">
+                <div class="fact-num">1991</div>
+                <div class="fact-text">Рік незалежності</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">24</div>
+                <div class="fact-text">Області</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">2</div>
+                <div class="fact-text">Моря</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">~30%</div>
+                <div class="fact-text">Чорноземів світу</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">1000+</div>
+                <div class="fact-text">Років історії</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- РОЗДІЛИ -->
+    <section class="section">
+        <h2 class="section-title">Відкрийте Україну</h2>
+        <p class="section-subtitle">Оберіть розділ, який вас цікавить, і дізнайтеся більше про нашу прекрасну країну</p>
+        <div class="info-grid">
+            <a href="history.html" class="info-box reveal">
+                <div class="emoji">📜</div>
+                <h4>Історія</h4>
+                <p>Тисячолітня історія</p>
+            </a>
+            <a href="culture.html" class="info-box reveal">
+                <div class="emoji">🎭</div>
+                <h4>Культура</h4>
+                <p>Традиції та мистецтво</p>
+            </a>
+            <a href="cities.html" class="info-box reveal">
+                <div class="emoji">🏙️</div>
+                <h4>Міста</h4>
+                <p>Красиві міста</p>
+            </a>
+            <a href="regions.html" class="info-box reveal">
+                <div class="emoji">🗺️</div>
+                <h4>Області</h4>
+                <p>Всі 24 області</p>
+            </a>
+            <a href="nature.html" class="info-box reveal">
+                <div class="emoji">🌿</div>
+                <h4>Природа</h4>
+                <p>Ландшафти та природа</p>
+            </a>
+            <a href="symbols.html" class="info-box reveal">
+                <div class="emoji">⚜️</div>
+                <h4>Символи</h4>
+                <p>Національні символи</p>
+            </a>
+            <a href="cuisine.html" class="info-box reveal">
+                <div class="emoji">🍲</div>
+                <h4>Кухня</h4>
+                <p>Смачні страви</p>
+            </a>
+            <a href="war.html" class="info-box reveal">
+                <div class="emoji">🛡️</div>
+                <h4>Війна</h4>
+                <p>Боротьба за свободу</p>
+            </a>
+        </div>
+    </section>
+
+    <!-- ПІДТРИМКА -->
+    <section class="help-ukraine">
+        <h2>🇺🇦 Україна потребує підтримки</h2>
+        <p>З 24 лютого 2022 року Україна захищає не лише свою землю, а й цінності всього демократичного світу. Ми боремося за свободу, незалежність та право жити у мирі.</p>
+        <div class="help-links">
+            <a href="war.html" class="btn">Дізнатися більше</a>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-flag">🇺🇦</div>
+            <h3>Слава Україні!</h3>
+            <p class="footer-quote">«Любіть Україну, як сонце, любіть, як вітер, і трави, і води...»<br>— Володимир Сосюра</p>
+            <div class="footer-links">
+                <a href="index.html">Головна</a>
+                <a href="history.html">Історія</a>
+                <a href="culture.html">Культура</a>
+                <a href="cities.html">Міста</a>
+                <a href="regions.html">Області</a>
+                <a href="nature.html">Природа</a>
+                <a href="symbols.html">Символи</a>
+                <a href="cuisine.html">Кухня</a>
+                <a href="war.html">Війна</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Україна — Серце Європи | Зроблено з ❤️ для України
+            </div>
+        </div>
+    </footer>
+
+    <!-- КНОПКА ВГОРУ -->
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

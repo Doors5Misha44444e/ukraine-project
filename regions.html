@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Області України — Україна</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav id="navbar">
+        <a class="logo" href="index.html">
+            <span>🇺🇦</span> Україна
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="history.html">Історія</a></li>
+            <li><a href="culture.html">Культура</a></li>
+            <li><a href="cities.html">Міста</a></li>
+            <li><a href="regions.html" class="active">Області</a></li>
+            <li><a href="nature.html">Природа</a></li>
+            <li><a href="symbols.html">Символи</a></li>
+            <li><a href="cuisine.html">Кухня</a></li>
+            <li><a href="war.html">Війна</a></li>
+        </ul>
+        <div class="burger" id="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- БАНЕР -->
+    <div class="page-banner banner-regions">
+        <div>
+            <div class="banner-emoji">🗺️</div>
+            <h1>Області України</h1>
+            <p>24 області + Автономна Республіка Крим та місто Київ</p>
+        </div>
+    </div>
+
+    <!-- КАРТА -->
+    <section class="section">
+        <h2 class="section-title">Карта України</h2>
+        <p class="section-subtitle">Адміністративний поділ та стан територій станом на 2026 рік</p>
+        
+        <div class="map-container">
+            <svg class="ukraine-map" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+                <!-- Спрощена карта України -->
+                <defs>
+                    <linearGradient id="freeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#4CAF50"/>
+                        <stop offset="100%" style="stop-color:#66BB6A"/>
+                    </linearGradient>
+                    <linearGradient id="partialGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#FF9800"/>
+                        <stop offset="100%" style="stop-color:#FFB74D"/>
+                    </linearGradient>
+                    <linearGradient id="occupiedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#f44336"/>
+                        <stop offset="100%" style="stop-color:#EF5350"/>
+                    </linearGradient>
+                </defs>
+                
+                <!-- Західна Україна (вільна) -->
+                <path d="M50,180 L80,150 L120,140 L160,130 L180,150 L170,180 L150,200 L130,230 L100,250 L70,240 L50,210 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="110" y="190" fill="#fff" font-size="10" text-anchor="middle">Львівська</text>
+                
+                <path d="M50,210 L70,240 L100,250 L90,280 L60,290 L40,260 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="70" y="265" fill="#fff" font-size="8" text-anchor="middle">Закарпатська</text>
+                
+                <path d="M100,250 L130,230 L160,250 L150,290 L120,300 L90,280 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="125" y="275" fill="#fff" font-size="8" text-anchor="middle">Івано-Франківська</text>
+                
+                <path d="M120,300 L150,290 L180,310 L170,350 L140,360 L110,340 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="145" y="330" fill="#fff" font-size="8" text-anchor="middle">Чернівецька</text>
+                
+                <path d="M160,130 L200,120 L240,130 L250,160 L230,190 L200,200 L170,180 L180,150 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="205" y="165" fill="#fff" font-size="9" text-anchor="middle">Волинська</text>
+                
+                <path d="M240,130 L290,120 L330,140 L320,180 L280,200 L250,190 L250,160 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="280" y="160" fill="#fff" font-size="9" text-anchor="middle">Рівненська</text>
+                
+                <path d="M170,180 L200,200 L230,190 L250,190 L280,200 L270,240 L230,260 L190,250 L160,250 L150,200 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="210" y="225" fill="#fff" font-size="9" text-anchor="middle">Тернопільська</text>
+                
+                <path d="M160,250 L190,250 L230,260 L240,300 L210,330 L180,310 L150,290 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="195" y="290" fill="#fff" font-size="9" text-anchor="middle">Хмельницька</text>
+                
+                <path d="M210,330 L240,300 L290,310 L300,350 L270,380 L230,370 L200,350 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="250" y="345" fill="#fff" font-size="9" text-anchor="middle">Вінницька</text>
+                
+                <!-- Центральна Україна -->
+                <path d="M280,200 L320,180 L370,190 L380,230 L350,260 L310,270 L270,240 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="325" y="230" fill="#fff" font-size="9" text-anchor="middle">Житомирська</text>
+                
+                <path d="M370,190 L420,170 L470,180 L480,220 L450,250 L410,260 L380,230 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="425" y="215" fill="#fff" font-size="10" text-anchor="middle">Київська</text>
+                <circle cx="440" cy="210" r="8" fill="#FFD500" stroke="#005BBB" stroke-width="2"/>
+                <text x="440" y="213" fill="#005BBB" font-size="6" text-anchor="middle">К</text>
+                
+                <path d="M470,180 L520,160 L570,170 L580,210 L550,240 L510,250 L480,220 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="525" y="205" fill="#fff" font-size="9" text-anchor="middle">Чернігівська</text>
+                
+                <path d="M570,170 L620,150 L670,170 L680,210 L650,250 L600,260 L580,210 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="625" y="210" fill="#fff" font-size="9" text-anchor="middle">Сумська</text>
+                
+                <path d="M310,270 L350,260 L380,230 L410,260 L400,300 L360,320 L320,310 L290,310 L270,240 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="340" y="285" fill="#fff" font-size="9" text-anchor="middle">Черкаська</text>
+                
+                <path d="M410,260 L450,250 L480,220 L510,250 L520,290 L490,320 L450,330 L400,300 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="455" y="285" fill="#fff" font-size="9" text-anchor="middle">Полтавська</text>
+                
+                <path d="M300,350 L360,320 L400,300 L450,330 L440,380 L400,410 L350,400 L300,380 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="375" y="365" fill="#fff" font-size="9" text-anchor="middle">Кіровоградська</text>
+                
+                <path d="M270,380 L300,380 L350,400 L340,440 L290,460 L250,440 L240,400 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="295" y="425" fill="#fff" font-size="9" text-anchor="middle">Одеська</text>
+                
+                <path d="M340,440 L350,400 L400,410 L420,450 L380,480 L340,470 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="375" y="445" fill="#fff" font-size="8" text-anchor="middle">Миколаївська</text>
+                
+                <!-- Східна Україна (частково окупована) -->
+                <path d="M510,250 L550,240 L600,260 L620,300 L590,340 L550,350 L520,290 Z" fill="url(#partialGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="560" y="295" fill="#fff" font-size="9" text-anchor="middle">Харківська</text>
+                
+                <path d="M490,320 L520,290 L550,350 L590,340 L600,380 L560,410 L520,400 L480,370 L450,330 Z" fill="url(#freeGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="530" y="360" fill="#fff" font-size="9" text-anchor="middle">Дніпропетровська</text>
+                
+                <path d="M420,450 L480,370 L520,400 L530,450 L490,480 L450,470 Z" fill="url(#partialGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="480" y="435" fill="#fff" font-size="8" text-anchor="middle">Херсонська</text>
+                
+                <path d="M530,450 L520,400 L560,410 L600,380 L640,400 L650,450 L600,480 L560,470 Z" fill="url(#partialGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="585" y="440" fill="#fff" font-size="9" text-anchor="middle">Запорізька</text>
+                
+                <path d="M600,380 L620,300 L670,320 L700,360 L690,410 L640,400 Z" fill="url(#partialGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="655" y="360" fill="#fff" font-size="9" text-anchor="middle">Донецька</text>
+                
+                <path d="M670,320 L720,280 L760,310 L750,360 L700,360 Z" fill="url(#partialGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="720" y="330" fill="#fff" font-size="9" text-anchor="middle">Луганська</text>
+                
+                <!-- Крим (окупований) -->
+                <path d="M490,480 L560,470 L600,480 L620,510 L580,540 L520,550 L470,530 L460,500 Z" fill="url(#occupiedGrad)" stroke="#fff" stroke-width="2"/>
+                <text x="540" y="515" fill="#fff" font-size="10" text-anchor="middle">АР Крим</text>
+                <text x="540" y="528" fill="#fff" font-size="7" text-anchor="middle">(окупований)</text>
+            </svg>
+            
+            <div class="map-legend">
+                <div class="legend-item">
+                    <div class="legend-color legend-free"></div>
+                    <span>Під контролем України</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color legend-partial"></div>
+                    <span>Частково окуповані</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color legend-occupied"></div>
+                    <span>Тимчасово окуповані</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ВСІ ОБЛАСТІ -->
+    <section class="section">
+        <h2 class="section-title">Всі регіони України</h2>
+        <p class="section-subtitle">Детальна інформація про кожну область та регіон</p>
+        
+        <div class="regions-grid">
+            <!-- Західна Україна -->
+            <div class="region-card reveal">
+                <h3>🦁 Львівська область</h3>
+                <p class="center">Центр: Львів</p>
+                <p>Культурна столиця України. Архітектурні перлини, кав'ярні, театри. Площа: 21 833 км². Населення: ~2.5 млн.</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🏔️ Закарпатська область</h3>
+                <p class="center">Центр: Ужгород</p>
+                <p>Край гір, термальних джерел та багатонаціональної культури. Єдина область, що межує з 4 країнами ЄС.</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>⛰️ Івано-Франківська область</h3>
+                <p class="center">Центр: Івано-Франківськ</p>
+                <p>Серце Карпат. Говерла, Буковель, гуцульська культура. Площа: 13 928 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🌲 Волинська область</h3>
+                <p class="center">Центр: Луцьк</p>
+                <p>Край озер та лісів. Шацькі озера, Луцький замок. Площа: 20 144 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🏰 Рівненська область</h3>
+                <p class="center">Центр: Рівне</p>
+                <p>Тунель кохання, замки Острога. Площа: 20 047 км². Населення: ~1.1 млн.</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🌾 Тернопільська область</h3>
+                <p class="center">Центр: Тернопіль</p>
+                <p>Замки, печери, Почаївська Лавра. Площа: 13 823 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🏯 Хмельницька область</h3>
+                <p class="center">Центр: Хмельницький</p>
+                <p>Кам'янець-Подільська фортеця — одне з 7 чудес України. Площа: 20 645 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🌸 Чернівецька область</h3>
+                <p class="center">Центр: Чернівці</p>
+                <p>«Маленький Відень». Університет (ЮНЕСКО), буковинська архітектура. Найменша область.</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <!-- Центральна Україна -->
+            <div class="region-card reveal">
+                <h3>🌳 Житомирська область</h3>
+                <p class="center">Центр: Житомир</p>
+                <p>Полісся, ліси, річки. Батьківщина Сергія Корольова. Площа: 29 832 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>⛪ Київська область</h3>
+                <p class="center">Центр: Київ (столиця)</p>
+                <p>Серце України. Софія Київська, Лавра, Хрещатик. Площа: 28 131 км². Населення: ~1.8 млн (без Києва).</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🏛️ Чернігівська область</h3>
+                <p class="center">Центр: Чернігів</p>
+                <p>Найдавніші храми Київської Русі. Антоніїви печери. Площа: 31 865 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🌻 Сумська область</h3>
+                <p class="center">Центр: Суми</p>
+                <p>Прикордонна область. Тростянецький палац, природні парки. Площа: 23 834 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>💧 Черкаська область</h3>
+                <p class="center">Центр: Черкаси</p>
+                <p>Географічний центр України. Канів — могила Шевченка. Площа: 20 916 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🎭 Полтавська область</h3>
+                <p class="center">Центр: Полтава</p>
+                <p>Батьківщина Гоголя, Котляревського. Полтавська битва 1709 року. Площа: 28 748 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🌾 Кіровоградська область</h3>
+                <p class="center">Центр: Кропивницький</p>
+                <p>Центр України. Родючі землі, сільське господарство. Площа: 24 588 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🍇 Вінницька область</h3>
+                <p class="center">Центр: Вінниця</p>
+                <p>Фонтан Roshen — найбільший в Європі. Піроговський музей. Площа: 26 513 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <!-- Південна Україна -->
+            <div class="region-card reveal">
+                <h3>⚓ Одеська область</h3>
+                <p class="center">Центр: Одеса</p>
+                <p>Перлина Чорного моря. Порт, курорти, гумор. Найбільша область. Площа: 33 310 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card reveal">
+                <h3>🚢 Миколаївська область</h3>
+                <p class="center">Центр: Миколаїв</p>
+                <p>Місто корабелів. Суднобудування, порти. Площа: 24 598 км².</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card partially-occupied reveal">
+                <h3>🌊 Херсонська область</h3>
+                <p class="center">Центр: Херсон</p>
+                <p>Таврійський степ, Олешківські піски. Херсон звільнено у листопаді 2022. Лівий берег окупований.</p>
+                <span class="region-status status-partial">⚠ Частково окупована</span>
+            </div>
+            
+            <!-- Східна Україна -->
+            <div class="region-card reveal">
+                <h3>🌊 Дніпропетровська область</h3>
+                <p class="center">Центр: Дніпро</p>
+                <p>Промисловий гігант. Космічна галузь, металургія. Площа: 31 914 км². Населення: ~3.2 млн.</p>
+                <span class="region-status status-free">✓ Вільна</span>
+            </div>
+            
+            <div class="region-card partially-occupied reveal">
+                <h3>🏭 Харківська область</h3>
+                <p class="center">Центр: Харків</p>
+                <p>Друге місто України. Наука, освіта, промисловість. Північні райони зазнали окупації.</p>
+                <span class="region-status status-partial">⚠ Частково окупована</span>
+            </div>
+            
+            <div class="region-card partially-occupied reveal">
+                <h3>⚡ Запорізька область</h3>
+                <p class="center">Центр: Запоріжжя</p>
+                <p>Острів Хортиця — колиска козацтва. ЗАЕС — найбільша АЕС Європи. Південні райони окуповані.</p>
+                <span class="region-status status-partial">⚠ Частково окупована</span>
+            </div>
+            
+            <div class="region-card partially-occupied reveal">
+                <h3>⛏️ Донецька область</h3>
+                <p class="center">Центр: Донецьк (окуп.) / Краматорськ</p>
+                <p>Промисловий регіон. Донбас. Окупована з 2014 року, бої тривають. Маріуполь — місто-герой.</p>
+                <span class="region-status status-partial">⚠ Частково окупована</span>
+            </div>
+            
+            <div class="region-card partially-occupied reveal">
+                <h3>🏗️ Луганська область</h3>
+                <p class="center">Центр: Луганськ (окуп.) / Сєвєродонецьк</p>
+                <p>Схід України. Окупована з 2014 року. Україна веде боротьбу за звільнення.</p>
+                <span class="region-status status-partial">⚠ Частково окупована</span>
+            </div>
+            
+            <!-- Крим -->
+            <div class="region-card occupied reveal">
+                <h3>🏖️ Автономна Республіка Крим</h3>
+                <p class="center">Центр: Сімферополь</p>
+                <p>Тимчасово окупований з 2014 року. Севастополь, Ялта, гори. Крим — це Україна! 🇺🇦</p>
+                <span class="region-status status-occupied">✗ Тимчасово окупований</span>
+            </div>
+            
+            <div class="region-card occupied reveal">
+                <h3>⚓ Севастополь</h3>
+                <p class="center">Місто зі спеціальним статусом</p>
+                <p>Місто-герой, база Чорноморського флоту. Тимчасово окупований з 2014 року.</p>
+                <span class="region-status status-occupied">✗ Тимчасово окупований</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- СТАТИСТИКА -->
+    <section class="facts-banner">
+        <h2>📊 Статистика регіонів</h2>
+        <div class="facts-container">
+            <div class="fact">
+                <div class="fact-num">24</div>
+                <div class="fact-text">Області</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">1</div>
+                <div class="fact-text">Автономна республіка</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">2</div>
+                <div class="fact-text">Міста спец. статусу</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">603 628</div>
+                <div class="fact-text">км² загальна площа</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-flag">🇺🇦</div>
+            <h3>Слава Україні!</h3>
+            <p class="footer-quote">«Ще не вмерла України і слава, і воля...»</p>
+            <div class="footer-links">
+                <a href="index.html">Головна</a>
+                <a href="history.html">Історія</a>
+                <a href="culture.html">Культура</a>
+                <a href="cities.html">Міста</a>
+                <a href="regions.html">Області</a>
+                <a href="nature.html">Природа</a>
+                <a href="symbols.html">Символи</a>
+                <a href="cuisine.html">Кухня</a>
+                <a href="war.html">Війна</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Україна — Серце Європи | Зроблено з ❤️ для України
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

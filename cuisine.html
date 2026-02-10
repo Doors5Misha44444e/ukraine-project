@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Українська кухня — Україна</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav id="navbar">
+        <a class="logo" href="index.html">
+            <span>🇺🇦</span> Україна
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="history.html">Історія</a></li>
+            <li><a href="culture.html">Культура</a></li>
+            <li><a href="cities.html">Міста</a></li>
+            <li><a href="regions.html">Області</a></li>
+            <li><a href="nature.html">Природа</a></li>
+            <li><a href="symbols.html">Символи</a></li>
+            <li><a href="cuisine.html" class="active">Кухня</a></li>
+            <li><a href="war.html">Війна</a></li>
+        </ul>
+        <div class="burger" id="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- БАНЕР -->
+    <div class="page-banner banner-cuisine">
+        <div>
+            <div class="banner-emoji">🍲</div>
+            <h1>Українська кухня</h1>
+            <p>Смаки, що зігрівають душу та єднають родину</p>
+        </div>
+    </div>
+
+    <!-- ГОЛОВНІ СТРАВИ -->
+    <section class="cuisine-section">
+        <h2 class="section-title" style="color: white;">Традиційні страви</h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">Українська кухня відома на весь світ різноманіттям та неповторним смаком</p>
+
+        <div class="cuisine-grid">
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🍲</div>
+                <h3>Борщ</h3>
+                <p>Король українського столу! Червоний борщ з буряком, капустою, м'ясом та часником. Подається з пампушками та сметаною. Спадщина ЮНЕСКО з 2022 року!</p>
+            </div>
+
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🥟</div>
+                <h3>Вареники</h3>
+                <p>Візитна картка України. З картоплею, сиром, вишнями, капустою, м'ясом — на будь-який смак! Подаються зі сметаною або шкварками.</p>
+            </div>
+
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🥩</div>
+                <h3>Сало</h3>
+                <p>Символ української кухні. Солоне, копчене, з часником, з перцем — сало є невід'ємною частиною святкового столу. Українці жартують, що сало — це любов!</p>
+            </div>
+
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🫔</div>
+                <h3>Голубці</h3>
+                <p>М'ясний або рисовий фарш у капустяному листі, тушковані в томатному соусі. Ніжне, ситне та дуже смачне блюдо!</p>
+            </div>
+
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🥞</div>
+                <h3>Млинці</h3>
+                <p>Тоненькі або пухкі, солодкі чи солоні. З м'ясом, сиром, грибами, ягодами, згущеним молоком. Люблять всі!</p>
+            </div>
+
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🫕</div>
+                <h3>Деруни</h3>
+                <p>Картопляні оладки, смажені до золотистої скоринки. Подаються гарячими зі сметаною. Проста, але геніальна страва!</p>
+            </div>
+
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🍖</div>
+                <h3>Шашлик</h3>
+                <p>М'ясо на шампурах, мариноване та смажене на вугіллі. Традиція пікніків та святкувань. Зі свинини, курки, баранини.</p>
+            </div>
+
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🥣</div>
+                <h3>Куліш</h3>
+                <p>Козацька каша з пшона, сала та цибулі. Готували на Січі. Ситна, смачна, традиційна страва українських воїнів.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- СУПИ -->
+    <section class="section">
+        <h2 class="section-title">Перші страви</h2>
+        <p class="section-subtitle">Українці люблять супи — гарячі, ситні, ароматні</p>
+        
+        <div class="cards-grid">
+            <div class="card card-red reveal">
+                <div class="card-img">🍲</div>
+                <div class="card-body">
+                    <h3>Борщ український</h3>
+                    <p>Понад 30 регіональних варіацій! Полтавський — з галушками, львівський — з сосисками, київський — з бараниною. Кожна господиня має свій секретний рецепт.</p>
+                </div>
+            </div>
+            
+            <div class="card card-green reveal">
+                <div class="card-img">🥒</div>
+                <div class="card-body">
+                    <h3>Зелений борщ</h3>
+                    <p>Весняна страва з щавлем або кропивою. Легкий, вітамінний, з яйцем та сметаною. Смак весни!</p>
+                </div>
+            </div>
+            
+            <div class="card card-yellow reveal">
+                <div class="card-img">🍗</div>
+                <div class="card-body">
+                    <h3>Курячий бульйон</h3>
+                    <p>«Єврейський пеніцилін» — лікує від застуди та смутку. З локшиною, овочами, зеленню. Тепло та турбота в тарілці.</p>
+                </div>
+            </div>
+            
+            <div class="card card-orange reveal">
+                <div class="card-img">🫘</div>
+                <div class="card-body">
+                    <h3>Квасоляний суп</h3>
+                    <p>Ситний суп з квасолею, копченостями, овочами. Західноукраїнська традиція. Смачно та поживно!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ВИПІЧКА -->
+    <section class="section" style="background: #f0f4f8; max-width: 100%; margin: 0;">
+        <div style="max-width: 1300px; margin: 0 auto; padding: 0 2rem;">
+            <h2 class="section-title">Випічка та солодощі</h2>
+            
+            <div class="cards-grid">
+                <div class="card card-yellow reveal">
+                    <div class="card-img">🍞</div>
+                    <div class="card-body">
+                        <h3>Паляниця</h3>
+                        <p>Традиційний український хліб. Паляниця має неповторний смак та аромат. Хліб — символ достатку. «Паляниця» — тест для ворога.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-orange reveal">
+                    <div class="card-img">🥐</div>
+                    <div class="card-body">
+                        <h3>Пампушки</h3>
+                        <p>Пухкі булочки з часниковим соусом — ідеальний супутник борщу. Солодкі пампушки — з маком, повидлом.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-purple reveal">
+                    <div class="card-img">🎂</div>
+                    <div class="card-body">
+                        <h3>Паска</h3>
+                        <p>Великодній хліб. Здобна, з глазур'ю та посипкою. Символ Воскресіння, святять у церкві. У кожної родини — свій рецепт.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-pink reveal">
+                    <div class="card-img">🍩</div>
+                    <div class="card-body">
+                        <h3>Коровай</h3>
+                        <p>Весільний хліб, прикрашений квітами з тіста. Символ благословення, родини, достатку. Випікають для молодят.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-blue reveal">
+                    <div class="card-img">🥮</div>
+                    <div class="card-body">
+                        <h3>Сирники</h3>
+                        <p>Оладки з сиру (творогу), смажені на сковорідці. Подаються зі сметаною, варенням, медом. Улюблений сніданок!</p>
+                    </div>
+                </div>
+                
+                <div class="card card-green reveal">
+                    <div class="card-img">🍪</div>
+                    <div class="card-body">
+                        <h3>Вергуни</h3>
+                        <p>Хрустке печиво, смажене у фритюрі. Посипане цукровою пудрою. Готують на свята, особливо на Масницю.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- НАПОЇ -->
+    <section class="section">
+        <h2 class="section-title">Напої</h2>
+        
+        <div class="cards-grid">
+            <div class="card card-teal reveal">
+                <div class="card-img">🍯</div>
+                <div class="card-body">
+                    <h3>Узвар</h3>
+                    <p>Традиційний напій з сушених фруктів: яблук, груш, чорносливу. Обов'язкова страва Святвечора. Корисний, смачний, натуральний!</p>
+                </div>
+            </div>
+            
+            <div class="card card-yellow reveal">
+                <div class="card-img">🥛</div>
+                <div class="card-body">
+                    <h3>Ряжанка</h3>
+                    <p>Кисломолочний напій з пряженого молока. Кремовий смак, корисний для здоров'я. Традиційний український продукт.</p>
+                </div>
+            </div>
+            
+            <div class="card card-red reveal">
+                <div class="card-img">🍷</div>
+                <div class="card-body">
+                    <h3>Вишнівка</h3>
+                    <p>Настоянка на вишнях. Солодка, ароматна, святкова. Готують вдома за старими рецептами. Також є сливовиця, калинівка.</p>
+                </div>
+            </div>
+            
+            <div class="card card-orange reveal">
+                <div class="card-img">🍺</div>
+                <div class="card-body">
+                    <h3>Медовуха</h3>
+                    <p>Давній слов'янський напій на меду. Солодкий, слабоалкогольний. Готували ще за часів Київської Русі.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СВЯТКОВІ СТРАВИ -->
+    <section class="cuisine-section">
+        <h2 class="section-title" style="color: white;">Святкові страви</h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">Страви, без яких не обходиться жодне українське свято</p>
+
+        <div class="cuisine-grid">
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🌾</div>
+                <h3>Кутя</h3>
+                <p>Головна страва Святвечора. Пшениця (або рис) з маком, медом, горіхами, родзинками. Символ достатку та пам'яті предків.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🐟</div>
+                <h3>Оселедець під шубою</h3>
+                <p>Шарований салат з оселедцем, буряком, картоплею, морквою, яйцями, майонезом. Новорічна класика!</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🥚</div>
+                <h3>Крашанки та писанки</h3>
+                <p>Великодні яйця. Крашанки — пофарбовані, їдять. Писанки — розписані воском, оберіг. Цибулиння дає червоний колір.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🥗</div>
+                <h3>Олів'є</h3>
+                <p>Новорічний салат з картоплею, ковбасою, огірками, горошком, яйцями, майонезом. Традиція з радянських часів, що прижилася.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🦆</div>
+                <h3>Качка з яблуками</h3>
+                <p>Святкова страва на Різдво чи Новий рік. Качка, фарширована яблуками, запечена до скоринки. Розкіш!</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🍄</div>
+                <h3>Вареники з грибами</h3>
+                <p>Пісна страва на Святвечір. Вареники з грибами та смаженою цибулею — неймовірний смак!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЦІКАВІ ФАКТИ -->
+    <section class="section">
+        <h2 class="section-title">Цікаві факти про українську кухню</h2>
+        
+        <div class="cards-grid">
+            <div class="card card-blue reveal">
+                <div class="card-img">🏆</div>
+                <div class="card-body">
+                    <h3>Борщ — спадщина ЮНЕСКО</h3>
+                    <p>У 2022 році культура приготування українського борщу включена до списку нематеріальної культурної спадщини ЮНЕСКО, що потребує термінової охорони. Це перемога!</p>
+                </div>
+            </div>
+            
+            <div class="card card-yellow reveal">
+                <div class="card-img">📊</div>
+                <div class="card-body">
+                    <h3>30+ видів вареників</h3>
+                    <p>В українській кухні існує понад 30 різновидів вареників: з картоплею, сиром, вишнями, капустою, м'ясом, грибами, маком, гарбузом...</p>
+                </div>
+            </div>
+            
+            <div class="card card-green reveal">
+                <div class="card-img">🌍</div>
+                <div class="card-body">
+                    <h3>Визнання у світі</h3>
+                    <p>Борщ входить у рейтинги найсмачніших супів світу. Українські ресторани відкриваються в Європі, США, Канаді. Світ полюбив українську кухню!</p>
+                </div>
+            </div>
+            
+            <div class="card card-orange reveal">
+                <div class="card-img">📜</div>
+                <h3>12 страв Святвечора</h3>
+                <div class="card-body">
+                    <p>На Святий Вечір готують 12 пісних страв — за числом апостолів. Кутя, узвар, вареники, голубці, риба, гриби, квасоля, капусняк та інші.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СТАТИСТИКА -->
+    <section class="facts-banner">
+        <h2>🍲 Кухня в цифрах</h2>
+        <div class="facts-container">
+            <div class="fact">
+                <div class="fact-num">100+</div>
+                <div class="fact-text">Традиційних страв</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">30+</div>
+                <div class="fact-text">Видів борщу</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">12</div>
+                <div class="fact-text">Страв на Святвечір</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">2022</div>
+                <div class="fact-text">Борщ у ЮНЕСКО</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-flag">🇺🇦</div>
+            <h3>Слава Україні!</h3>
+            <p class="footer-quote">«Борщ та каша — їжа наша!»<br>— Народна мудрість</p>
+            <div class="footer-links">
+                <a href="index.html">Головна</a>
+                <a href="history.html">Історія</a>
+                <a href="culture.html">Культура</a>
+                <a href="cities.html">Міста</a>
+                <a href="regions.html">Області</a>
+                <a href="nature.html">Природа</a>
+                <a href="symbols.html">Символи</a>
+                <a href="cuisine.html">Кухня</a>
+                <a href="war.html">Війна</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Україна — Серце Європи | Зроблено з ❤️ для України
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Природа України — Україна</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav id="navbar">
+        <a class="logo" href="index.html">
+            <span>🇺🇦</span> Україна
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="history.html">Історія</a></li>
+            <li><a href="culture.html">Культура</a></li>
+            <li><a href="cities.html">Міста</a></li>
+            <li><a href="regions.html">Області</a></li>
+            <li><a href="nature.html" class="active">Природа</a></li>
+            <li><a href="symbols.html">Символи</a></li>
+            <li><a href="cuisine.html">Кухня</a></li>
+            <li><a href="war.html">Війна</a></li>
+        </ul>
+        <div class="burger" id="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- БАНЕР -->
+    <div class="page-banner banner-nature">
+        <div>
+            <div class="banner-emoji">🌿</div>
+            <h1>Природа України</h1>
+            <p>Від Карпатських гір до Чорного моря — неймовірне різноманіття</p>
+        </div>
+    </div>
+
+    <!-- ЛАНДШАФТИ -->
+    <section class="section">
+        <h2 class="section-title">Природні зони</h2>
+        <p class="section-subtitle">Україна вражає різноманіттям ландшафтів та природних красот</p>
+
+        <div class="nature-grid">
+            <div class="nature-card reveal">
+                <div class="nature-icon" style="background: linear-gradient(135deg, #2d5016, #4a7c25);">🏔️</div>
+                <div class="nature-info">
+                    <h3>Карпатські гори</h3>
+                    <p>Найвища точка — гора Говерла (2061 м). Карпати вражають полонинами, смерековими лісами, водоспадами та чистим гірським повітрям. Буковель, Драгобрат — популярні курорти.</p>
+                </div>
+            </div>
+
+            <div class="nature-card reveal">
+                <div class="nature-icon" style="background: linear-gradient(135deg, #0077be, #00a8e8);">🌊</div>
+                <div class="nature-info">
+                    <h3>Чорне море</h3>
+                    <p>Глибоке та загадкове море. Чудові пляжі Одеси, Затоки, Скадовська. Понад 1500 км узбережжя. Унікальна екосистема, дельфіни, медузи.</p>
+                </div>
+            </div>
+
+            <div class="nature-card reveal">
+                <div class="nature-icon" style="background: linear-gradient(135deg, #00bcd4, #0097a7);">🏖️</div>
+                <div class="nature-info">
+                    <h3>Азовське море</h3>
+                    <p>Найменше море у світі, тепле та мілке. Ідеальне для сімейного відпочинку. Бердянськ, Кирилівка — популярні курорти. Лікувальні грязі та солоні озера.</p>
+                </div>
+            </div>
+
+            <div class="nature-card reveal">
+                <div class="nature-icon" style="background: linear-gradient(135deg, #8B6914, #DAA520);">🌾</div>
+                <div class="nature-info">
+                    <h3>Степова зона</h3>
+                    <p>Україна володіє третиною світових запасів чорнозему — найродючішого ґрунту. Безкраї степи з ковилою, тюльпанами, маками — справжнє диво природи.</p>
+                </div>
+            </div>
+
+            <div class="nature-card reveal">
+                <div class="nature-icon" style="background: linear-gradient(135deg, #1a6b3c, #2ecc71);">🌲</div>
+                <div class="nature-info">
+                    <h3>Поліські ліси</h3>
+                    <p>Полісся — край лісів, боліт та озер. Реліктові ліси, де живуть зубри, рисі, вовки, чорні лелеки. Шацькі озера — перлина Волині.</p>
+                </div>
+            </div>
+
+            <div class="nature-card reveal">
+                <div class="nature-icon" style="background: linear-gradient(135deg, #2980b9, #3498db);">💧</div>
+                <div class="nature-info">
+                    <h3>Ріка Дніпро</h3>
+                    <p>Третя за довжиною ріка Європи (2201 км). Головна водна артерія України, оспівана Шевченком. «Ревё та стогне Дніпр широкий...»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ЗАПОВІДНИКИ -->
+    <section class="section" style="background: #f0f4f8; max-width: 100%; margin: 0;">
+        <div style="max-width: 1300px; margin: 0 auto; padding: 0 2rem;">
+            <h2 class="section-title">Заповідники та національні парки</h2>
+            <p class="section-subtitle">Україна має розгалужену мережу природоохоронних територій</p>
+            
+            <div class="cards-grid">
+                <div class="card card-green reveal">
+                    <div class="card-img">🦬</div>
+                    <div class="card-body">
+                        <h3>Асканія-Нова</h3>
+                        <p>Єдиний у Європі природний степовий заповідник. Зебри, бізони, антилопи, сайгаки живуть на волі. Заснований у 1898 році.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-yellow reveal">
+                    <div class="card-img">☢️</div>
+                    <div class="card-body">
+                        <h3>Чорнобильський заповідник</h3>
+                        <p>Зона відчуження стала притулком для диких тварин. Коні Пржевальського, вовки, рисі, зубри — природа повернулася.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-blue reveal">
+                    <div class="card-img">🏞️</div>
+                    <div class="card-body">
+                        <h3>Карпатський національний парк</h3>
+                        <p>Створений у 1980 році. Говерла, Петрос, Чорногора. Ендемічні рослини та тварини. Рай для туристів.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-teal reveal">
+                    <div class="card-img">🦅</div>
+                    <div class="card-body">
+                        <h3>Дунайський біосферний заповідник</h3>
+                        <p>Дельта Дунаю — рай для птахів. Понад 300 видів птахів, рідкісні рослини. Унікальна водно-болотна екосистема.</p>
+                    </div>
+                </div>
+                
+                <div class="card card-purple reveal">
+                    <div class="card-img">🌳</div>
+                    <div class="card-body">
+                        <h3>Шацький національний парк</h3>
+                        <p>Озеро Світязь — найглибше озеро України (58 м). Чиста вода, ліси, легенди. «Українська Швейцарія».</p>
+                    </div>
+                </div>
+                
+                <div class="card card-orange reveal">
+                    <div class="card-img">🏜️</div>
+                    <div class="card-body">
+                        <h3>Олешківські піски</h3>
+                        <p>Найбільша пустеля Європи — 160 000 га. Унікальний ландшафт на півдні Херсонщини. Дюни, ящірки, ефемери.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ПРИРОДНІ ДИВА -->
+    <section class="section">
+        <h2 class="section-title">Природні дива України</h2>
+        
+        <div class="cards-grid">
+            <div class="card card-blue reveal">
+                <div class="card-img">💎</div>
+                <div class="card-body">
+                    <h3>Тунель кохання</h3>
+                    <p>Романтичний зелений тунель біля Клевані на Рівненщині. Дерева утворили природну арку над залізницею. Найромантичніше місце України.</p>
+                </div>
+            </div>
+            
+            <div class="card card-red reveal">
+                <div class="card-img">🌺</div>
+                <div class="card-body">
+                    <h3>Долина нарцисів</h3>
+                    <p>Закарпаття. Найбільша популяція нарцисів у Центральній Європі. Цвітіння у травні — незабутнє видовище.</p>
+                </div>
+            </div>
+            
+            <div class="card card-green reveal">
+                <div class="card-img">🌊</div>
+                <div class="card-body">
+                    <h3>Джуринський водоспад</h3>
+                    <p>Найвищий рівнинний водоспад України (16 м) у Тернопільській області. Поруч — руїни замку.</p>
+                </div>
+            </div>
+            
+            <div class="card card-purple reveal">
+                <div class="card-img">🕳️</div>
+                <div class="card-body">
+                    <h3>Оптимістична печера</h3>
+                    <p>Найдовша гіпсова печера у світі — понад 260 км. Тернопільщина. Підземний лабіринт з кристалами.</p>
+                </div>
+            </div>
+            
+            <div class="card card-orange reveal">
+                <div class="card-img">🏔️</div>
+                <div class="card-body">
+                    <h3>Скелі Довбуша</h3>
+                    <p>Скельний комплекс в Карпатах. Язичницьке святилище, печери розбійника Довбуша. Містичне місце.</p>
+                </div>
+            </div>
+            
+            <div class="card card-teal reveal">
+                <div class="card-img">🦩</div>
+                <div class="card-body">
+                    <h3>Рожеві озера</h3>
+                    <p>Лемурійське озеро на Херсонщині. Вода рожевого кольору через спеціальні бактерії. Унікальний пейзаж.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФЛОРА ТА ФАУНА -->
+    <section class="cuisine-section">
+        <h2 class="section-title" style="color: white;">Флора та фауна</h2>
+        <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">Багате біорізноманіття українських земель</p>
+
+        <div class="cuisine-grid">
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🦌</div>
+                <h3>Олень благородний</h3>
+                <p>Живе в Карпатах та Поліссі. Символ українських лісів, маєстатичний мешканець хащ.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🦬</div>
+                <h3>Зубр</h3>
+                <p>Найбільша наземна тварина Європи. Відновлена популяція в Україні після майже повного знищення.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🦅</div>
+                <h3>Орлан-білохвіст</h3>
+                <p>Величний хижий птах. Розмах крил до 2.5 м. Живе біля водойм, полює на рибу.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🐺</div>
+                <h3>Вовк</h3>
+                <p>Хижак українських лісів. Важливий для екосистеми. Популяція відновлюється.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🦡</div>
+                <h3>Борсук</h3>
+                <p>Типовий мешканець українських лісів. Риє глибокі нори, активний вночі.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🐬</div>
+                <h3>Чорноморський дельфін</h3>
+                <p>Три види дельфінів живуть у Чорному морі. Афаліна, білобочка, морська свиня.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🌻</div>
+                <h3>Соняшник</h3>
+                <p>Україна — лідер з виробництва соняшникової олії. Золоті поля — символ країни.</p>
+            </div>
+            
+            <div class="cuisine-card reveal">
+                <div class="cuisine-emoji">🌸</div>
+                <h3>Едельвейс</h3>
+                <p>Рідкісна квітка Карпат. Росте високо в горах. Символ мужності та кохання.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- СТАТИСТИКА -->
+    <section class="facts-banner">
+        <h2>🌿 Природа в цифрах</h2>
+        <div class="facts-container">
+            <div class="fact">
+                <div class="fact-num">13</div>
+                <div class="fact-text">Природних заповідників</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">47</div>
+                <div class="fact-text">Національних парків</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">73 000</div>
+                <div class="fact-text">Видів флори та фауни</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">2061 м</div>
+                <div class="fact-text">Висота Говерли</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-flag">🇺🇦</div>
+            <h3>Слава Україні!</h3>
+            <p class="footer-quote">«Ревё та стогне Дніпр широкий, сердитий вітер завива...»<br>— Тарас Шевченко</p>
+            <div class="footer-links">
+                <a href="index.html">Головна</a>
+                <a href="history.html">Історія</a>
+                <a href="culture.html">Культура</a>
+                <a href="cities.html">Міста</a>
+                <a href="regions.html">Області</a>
+                <a href="nature.html">Природа</a>
+                <a href="symbols.html">Символи</a>
+                <a href="cuisine.html">Кухня</a>
+                <a href="war.html">Війна</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Україна — Серце Європи | Зроблено з ❤️ для України
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>

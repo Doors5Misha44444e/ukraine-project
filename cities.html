@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Міста України — Україна</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- НАВІГАЦІЯ -->
+    <nav id="navbar">
+        <a class="logo" href="index.html">
+            <span>🇺🇦</span> Україна
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="history.html">Історія</a></li>
+            <li><a href="culture.html">Культура</a></li>
+            <li><a href="cities.html" class="active">Міста</a></li>
+            <li><a href="regions.html">Області</a></li>
+            <li><a href="nature.html">Природа</a></li>
+            <li><a href="symbols.html">Символи</a></li>
+            <li><a href="cuisine.html">Кухня</a></li>
+            <li><a href="war.html">Війна</a></li>
+        </ul>
+        <div class="burger" id="burger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- БАНЕР -->
+    <div class="page-banner banner-cities">
+        <div>
+            <div class="banner-emoji">🏙️</div>
+            <h1>Міста України</h1>
+            <p>Від давнього Києва до перлини Чорного моря — Одеси</p>
+        </div>
+    </div>
+
+    <!-- ГОЛОВНІ МІСТА -->
+    <section class="section">
+        <h2 class="section-title">Найбільші міста</h2>
+        <p class="section-subtitle">Кожне місто України має свій неповторний характер, історію та атмосферу</p>
+
+        <div class="cities-grid">
+            <div class="city-card reveal">
+                <div class="city-bg" style="background: linear-gradient(135deg, #005BBB, #003366);">⛪</div>
+                <div class="city-overlay">
+                    <h3>Київ — 2.8 млн</h3>
+                    <p>Столиця України, місто з 1500-річною історією. Софійський собор, Києво-Печерська Лавра, Хрещатик — серце нації.</p>
+                </div>
+            </div>
+
+            <div class="city-card reveal">
+                <div class="city-bg" style="background: linear-gradient(135deg, #2d5016, #4a7c25);">🏭</div>
+                <div class="city-overlay">
+                    <h3>Харків — 1.4 млн</h3>
+                    <p>Перша столиця України, місто студентів та науки. Площа Свободи — одна з найбільших площ Європи.</p>
+                </div>
+            </div>
+
+            <div class="city-card reveal">
+                <div class="city-bg" style="background: linear-gradient(135deg, #0077be, #00a8e8);">⚓</div>
+                <div class="city-overlay">
+                    <h3>Одеса — 1 млн</h3>
+                    <p>Перлина Чорного моря. Місто гумору, Потьомкінських сходів та неймовірних пляжів. Внесена до спадщини ЮНЕСКО.</p>
+                </div>
+            </div>
+
+            <div class="city-card reveal">
+                <div class="city-bg" style="background: linear-gradient(135deg, #1a6b3c, #2ecc71);">🌊</div>
+                <div class="city-overlay">
+                    <h3>Дніпро — 980 тис</h3>
+                    <p>Місто на великій ріці Дніпро. Найдовша набережна в Європі, космічна промисловість та сучасна архітектура.</p>
+                </div>
+            </div>
+
+            <div class="city-card reveal">
+                <div class="city-bg" style="background: linear-gradient(135deg, #8B4513, #D2691E);">🏰</div>
+                <div class="city-overlay">
+                    <h3>Львів — 720 тис</h3>
+                    <p>Культурна столиця України. Середньовічна архітектура, кав'ярні, шоколад та неповторна атмосфера затишку.</p>
+                </div>
+            </div>
+
+            <div class="city-card reveal">
+                <div class="city-bg" style="background: linear-gradient(135deg, #e67e22, #f39c12);">⚡</div>
+                <div class="city-overlay">
+                    <h3>Запоріжжя — 710 тис</h3>
+                    <p>Острів Хортиця — колиска запорозького козацтва. Дніпрогес, промисловий гігант, історія та сучасність.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- БІЛЬШЕ МІСТ -->
+    <section class="section" style="background: #f0f4f8; max-width: 100%; margin: 0;">
+        <div style="max-width: 1300px; margin: 0 auto; padding: 0 2rem;">
+            <h2 class="section-title">Інші важливі міста</h2>
+            
+            <div class="cities-grid">
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #9b59b6, #8e44ad);">🎓</div>
+                    <div class="city-overlay">
+                        <h3>Вінниця — 370 тис</h3>
+                        <p>Фонтан Roshen — найбільший світломузичний фонтан Європи. Місто комфорту та інновацій.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #16a085, #1abc9c);">🏛️</div>
+                    <div class="city-overlay">
+                        <h3>Миколаїв — 470 тис</h3>
+                        <p>Місто корабелів. Історія суднобудування, порти та морська культура. Місто-герой.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #3498db, #2980b9);">🌊</div>
+                    <div class="city-overlay">
+                        <h3>Херсон — 280 тис</h3>
+                        <p>Ворота до Криму. Звільнений у листопаді 2022. Таврійський край, кавуни та стійкість.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #e74c3c, #c0392b);">🏭</div>
+                    <div class="city-overlay">
+                        <h3>Кривий Ріг — 610 тис</h3>
+                        <p>Найдовше місто України (126 км). Залізорудна столиця. Батьківщина Президента Зеленського.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #34495e, #2c3e50);">📚</div>
+                    <div class="city-overlay">
+                        <h3>Полтава — 280 тис</h3>
+                        <p>Серце України. Полтавська битва 1709 року, білі галушки, Гоголь та Котляревський.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #27ae60, #2ecc71);">🌳</div>
+                    <div class="city-overlay">
+                        <h3>Чернігів — 280 тис</h3>
+                        <p>Одне з найстаріших міст. Антоніїви печери, древні храми, героїчний опір у 2022 році.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #f1c40f, #f39c12);">🏔️</div>
+                    <div class="city-overlay">
+                        <h3>Ужгород — 115 тис</h3>
+                        <p>Серце Закарпаття. Стародавній замок, квітучі сакури, угорський колорит та термальні джерела.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #e91e63, #c2185b);">🌸</div>
+                    <div class="city-overlay">
+                        <h3>Чернівці — 260 тис</h3>
+                        <p>«Маленький Відень». Університет (ЮНЕСКО), буковинська архітектура, мультикультурність.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #00bcd4, #0097a7);">⛰️</div>
+                    <div class="city-overlay">
+                        <h3>Івано-Франківськ — 235 тис</h3>
+                        <p>Ворота в Карпати. Близько до Буковелю, гуцульська культура, молодіжне місто.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #795548, #5d4037);">🏯</div>
+                    <div class="city-overlay">
+                        <h3>Кам'янець-Подільський — 100 тис</h3>
+                        <p>Місто-фортеця на скелі. Стара фортеця, каньйон Смотрича — одне з 7 чудес України.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #607d8b, #455a64);">🌲</div>
+                    <div class="city-overlay">
+                        <h3>Рівне — 245 тис</h3>
+                        <p>Тунель кохання, замки Волині. Край озер та лісів, історія та природа.</p>
+                    </div>
+                </div>
+                
+                <div class="city-card reveal">
+                    <div class="city-bg" style="background: linear-gradient(135deg, #ff5722, #e64a19);">🏰</div>
+                    <div class="city-overlay">
+                        <h3>Луцьк — 215 тис</h3>
+                        <p>Замок Любарта — найкраще збережена фортеця України. Волинські традиції та гостинність.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- СТАТИСТИКА -->
+    <section class="facts-banner">
+        <h2>🏙️ Міста України в цифрах</h2>
+        <div class="facts-container">
+            <div class="fact">
+                <div class="fact-num">460</div>
+                <div class="fact-text">Міст в Україні</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">6</div>
+                <div class="fact-text">Міст-мільйонників</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">1500+</div>
+                <div class="fact-text">Років Києву</div>
+            </div>
+            <div class="fact">
+                <div class="fact-num">126 км</div>
+                <div class="fact-text">Довжина Кривого Рогу</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ФУТЕР -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-flag">🇺🇦</div>
+            <h3>Слава Україні!</h3>
+            <p class="footer-quote">«Любіть Україну, як сонце, любіть...»</p>
+            <div class="footer-links">
+                <a href="index.html">Головна</a>
+                <a href="history.html">Історія</a>
+                <a href="culture.html">Культура</a>
+                <a href="cities.html">Міста</a>
+                <a href="regions.html">Області</a>
+                <a href="nature.html">Природа</a>
+                <a href="symbols.html">Символи</a>
+                <a href="cuisine.html">Кухня</a>
+                <a href="war.html">Війна</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Україна — Серце Європи | Зроблено з ❤️ для України
+            </div>
+        </div>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" onclick="scrollToTop()">↑</button>
+    <script src="script.js"></script>
+</body>
+</html>
